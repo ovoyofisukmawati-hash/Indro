@@ -1,0 +1,26 @@
+/*
+      www.OnlineWebFonts.Com 
+      You must credit the author Copy this link on your web 
+      <div>Font made from <a href="http://www.onlinewebfonts.com/fonts">Web Fonts</a>is licensed by CC BY 4.0</div>
+      OR
+      <a href="http://www.onlinewebfonts.com/fonts">Web Fonts</a>
+
+      CSS rules to specify fonts
+
+      font-family: "Eina01-Bold";;
+
+*/
+
+@font-face{
+    font-family: "Eina01-Bold";
+    src: url("../fonts/2d57f676e3d6955778fb8acac0176b9a.40f63.eot");
+    src: url("../fonts/2d57f676e3d6955778fb8acac0176b9a.40f63.eot")format("embedded-opentype"),
+        url("../fonts/2d57f676e3d6955778fb8acac0176b9a.40f63.woff")format("woff"),
+        url("../fonts/2d57f676e3d6955778fb8acac0176b9a.40f63.woff2")format("woff2"),
+        url("../fonts/2d57f676e3d6955778fb8acac0176b9a.40f63.ttf")format("truetype"),
+        url("../images/2d57f676e3d6955778fb8acac0176b9a.40f63.svg")format("svg");
+    font-weight:normal;
+    font-style:normal;
+    font-display:swap;
+}
+ 
